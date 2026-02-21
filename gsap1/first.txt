@@ -1,0 +1,18 @@
+GSAP-GreenSock Animation Platform 
+
+used to make Animation and its a js library 
+
+its basically used for moving element from one place to another 
+
+way to animate in gsap methods - to(), from(),
+
+to()- from initial to final
+
+from() -from final to initial
+
+duration, delay, x, y, stagger(-, +), 
+
+repeat(-1), infinite time chalega 
+
+yoyo: is used for move continious from one side to another and vice versa at infinite time ;
+
