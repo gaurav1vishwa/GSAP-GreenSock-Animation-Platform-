@@ -1,0 +1,6 @@
+GSAP-GreenSock Animation Platform 
+
+used to make Animation and its a js library 
+
+its basically used for moving element from one place to another 
+
