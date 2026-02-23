@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: black;
+    font-family:Helvetica;
+    color:white;
+}
+html , body {
+    height: 100%;
+    width: 100%;
+}
+.main {
+    width: 100%;
+    height: 100%;
+    background-color: black;
+        display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.image {
+
+    background: url('/gsap4_P1/premium_photo-1689801528291-9f19fe63284f.avif');
+    background-position: center;
+    background-size: cover;
+    width: 70vw;
+    height: 60vh;
+}
+.cursor {
+    width: 20px;
+    height: 20px;
+    background-color: bisque;
+    border-radius: 50%;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 5px;
+    color: black;
+    text-align: center;
+}
