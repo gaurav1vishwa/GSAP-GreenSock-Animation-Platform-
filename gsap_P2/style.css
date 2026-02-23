@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+html body {
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+}
+
+.page1{
+    width: 100%;
+    height: 100vh;
+    background: url("backgrond_image.avif");
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+.nave {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.2rem 2.3rem;
+}
+.nave i {
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+.box {
+    background-color: rgba(255, 255, 255, 0.116);
+    position: absolute;
+    top:0;
+    right:-30%;
+    width: 30%;
+    height: 100%;
+    backdrop-filter:blur(12px);
+    padding: 5rem 2.4rem;
+}
+.box h2 {
+    padding: 1rem 2rem;
+    font-size: 2rem;
+    text-transform: capitalize;
+}
+.box i {
+    cursor: pointer;
+    position:absolute;
+    top: 2rem;
+    right: 2rem;
+    background-color: rgba(255, 228, 196, 0.452);
+    padding: 1rem;
+    border-radius: 50%;
+    font-size: 1rem;
+}
